@@ -1,0 +1,14 @@
+[project]
+name = "wall-clock-max-drift-utils"
+version = "0.1.0"
+description = "Reports the largest difference seen between a monotonic clock and wall time."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
